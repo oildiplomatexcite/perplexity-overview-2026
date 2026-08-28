@@ -26,7 +26,7 @@ An overview guide to **Perplexity 2026** — an AI-powered search and answer eng
 
 ---
 
-![Perplexity AI search workspace](perplexity.webp)
+![Perplexity AI search workspace](perplexity.jpg)
 
 ---
 
